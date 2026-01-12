@@ -21,13 +21,13 @@ A PHP library for integrating with payment gateways using secure SSL client cert
 
 Install via Composer:
 
-`bash composer require den_sah/payment-gateway`
+`bash composer require densah1989/payment-gateway`
 
 ## Manual installation
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/den_sah/payment-gateway.git](https://github.com/den_sah/payment-gateway.git)
+   git clone [https://github.com/densah1989/payment-gateway.git](https://github.com/densah1989/payment-gateway.git)
    cd payment-gateway
    
 2. Install dependencies:

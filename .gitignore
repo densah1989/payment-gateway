@@ -1,0 +1,13 @@
+/vendor
+/composer.lock
+.env
+.phpunit.result.cache
+.idea
+.DS_Store
+
+*.pem
+*.key
+*.p12
+*.crt
+
+!certs/.gitkeep

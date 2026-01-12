@@ -1,0 +1,29 @@
+{
+    "name": "den_sah/payment-gateway",
+    "description": "A PHP library for mTLS Payment Gateway integration with HMAC signing.",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Denys Sakharov",
+            "email": "iam@den-sah.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4 || ^8.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "vlucas/phpdotenv": "^5.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "DenSah\\PaymentGateway\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DenSah\\PaymentGateway\\Tests\\": "tests/"
+        }
+    }
+}
